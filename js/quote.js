@@ -1,7 +1,7 @@
 // Quote form.
 // Paste your Google Apps Script web-app URL between the quotes (see README.md, "Quote form").
 // While it is empty, the form opens the visitor's email app with everything filled in instead.
-const FORM_ENDPOINT = '';
+const FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxHw-swgAezgPivf4AQY3qQmc9N4LYnq-6bTZRIdkbmpXngpbbK88o3FmUAnnhV1Kt3/exec';
 const FALLBACK_EMAIL = 'partyonmass@gmail.com';
 
 (function () {
