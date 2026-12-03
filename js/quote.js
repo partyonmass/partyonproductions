@@ -51,8 +51,11 @@ const FALLBACK_EMAIL = 'partyonmass@gmail.com';
       endTime: prettyTime(fd.get('endTime')),
       venue: fd.get('venue').trim(),
       services: fd.getAll('services').join(', '),
+      heardAbout: fd.get('heardAbout').trim(),
       notes: fd.get('notes').trim(),
     };
+    // Shown at the top of Notes in the email and the sheet (no Apps Script change needed)
+    if (data.heardAbout) data.notes = 'How they heard about me: ' + data.heardAbout + (data.notes ? '\n\n' + data.notes : '');
     const subject = 'New Request: ' + data.name + ' | ' + data.eventKind + ' | ' + data.eventDate;
 
     if (!FORM_ENDPOINT) {
