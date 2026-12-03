@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request a Quote | Party On Productions</title>
+  <meta name="description" content="Request a quote from Party On Productions: thoughtful DJ, emcee and games for weddings, B'nai Mitzvot and parties.">
+  <link rel="canonical" href="https://www.partyonmass.com/quote.html">
+  <link rel="icon" type="image/png" href="assets/art/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=WindSong:wght@400;500&family=Cormorant:wght@400;500;600&family=Jost:wght@300;400;500&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=35">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="index.html" aria-label="Party On Productions, home">
+    <img src="assets/art/favicon.png" alt="" width="46" height="46">
+    <span>Party On Productions</span>
+  </a>
+  <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <ul>
+    <li><a href="index.html#meet">About</a></li>
+    <li><a href="index.html#services">Services</a></li>
+    <li><a href="index.html#reviews">Reviews</a></li>
+    <li><a href="index.html#videos">Videos</a></li>
+    <li><a class="pill" href="quote.html" aria-current="page">Request a Quote</a></li>
+  </ul>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="plx-bg"><img src="assets/img/hero-lights.jpg" alt="" data-speed="0.25"></div>
+    <span class="eyebrow" style="color:#f1e1f4">Party On Productions</span>
+    <h1 class="title" style="margin-top:12px">Request a <span class="acc">Quote</span></h1>
+    <p class="script">Tell me a little about your event &amp; I'll be in touch soon.</p>
+  </section>
+
+  <section class="quote">
+    <img class="petal wash" src="assets/art/flowers-full.png?v=4" alt="" style="width:min(560px,76vw); right:-150px; top:120px; rotate:16deg; opacity:.22" data-parallax="-0.2">
+    <img class="petal wash" src="assets/art/flower-dangle.png?v=4" alt="" style="width:min(400px,60vw); left:-110px; bottom:60px; rotate:-16deg; opacity:.22" data-parallax="0.18">
+    <div class="narrow">
+      <div class="form-card">
+        <form id="quote-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Name <span class="req">*</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="email">Email <span class="req">*</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone <span class="req">*</span></label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+            </div>
+            <div class="field">
+              <label for="best">Best times to reach you by phone</label>
+              <input id="best" name="bestTimes" type="text" placeholder="e.g. weekdays after 5">
+            </div>
+            <div class="field">
+              <label for="date">Date of event <span class="req">*</span></label>
+              <input id="date" name="eventDate" type="date" required>
+            </div>
+            <div class="field">
+              <label for="kind">Kind of event</label>
+              <select id="kind" name="eventKind">
+                <option>Bar/Bat/Kabbalat Mitzvah</option>
+                <option>Wedding</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="start">Start time <span class="req">*</span></label>
+              <input id="start" name="startTime" type="time" required>
+            </div>
+            <div class="field">
+              <label for="end">End time</label>
+              <input id="end" name="endTime" type="time">
+            </div>
+            <div class="field full">
+              <label for="venue">Venue name (or town/state if not confirmed yet)</label>
+              <input id="venue" name="venue" type="text">
+            </div>
+            <fieldset>
+              <legend>Services</legend>
+              <div class="checks">
+                <label><input type="checkbox" name="services" value="DJ"><span>DJ</span></label>
+                <label><input type="checkbox" name="services" value="Emcee"><span>Emcee</span></label>
+                <label><input type="checkbox" name="services" value="Uplighting"><span>Uplighting</span></label>
+                <label><input type="checkbox" name="services" value="Projector/Screen Rental"><span>Projector/Screen Rental</span></label>
+                <label><input type="checkbox" name="services" value="Referral requests"><span>Referral requests</span></label>
+                <label><input type="checkbox" name="services" value="Other"><span>Other</span></label>
+              </div>
+            </fieldset>
+            <div class="field full">
+              <label for="heard">How did you hear about me?</label>
+              <input id="heard" name="heardAbout" type="text">
+            </div>
+            <div class="field full">
+              <label for="notes">Anything else?</label>
+              <textarea id="notes" name="notes" rows="4"></textarea>
+            </div>
+            <div class="hp" aria-hidden="true">
+              <label for="website">Leave this empty</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="form-foot">
+              <button class="btn" type="submit">Send Request</button>
+              <span class="form-status" role="status" aria-live="polite"></span>
+            </div>
+          </div>
+        </form>
+        <div class="thanks" id="thanks" hidden>
+          <img src="assets/art/flowers-full.png?v=4" alt="">
+          <h2 class="title"><span class="acc">Thank you!</span></h2>
+          <p class="script" style="margin-top:10px">Your request is on its way. I'll be in touch soon.</p>
+          <p style="margin-top:26px"><a class="btn ghost" href="index.html">Back to home</a></p>
+        </div>
+      </div>
+      <p class="contact-line">Prefer email? <a href="mailto:partyonmass@gmail.com">partyonmass@gmail.com</a></p>
+      <p class="contact-line" style="margin-top:18px"><a class="btn" href="https://squareup.com/appointments/book/5q2qr2x68r4ny5/LP0TB3EDXN5KB/services" target="_blank" rel="noopener">Schedule a Call</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <img class="badge" src="assets/art/logo-badge.png" alt="Party On Productions" width="130" height="130" loading="lazy">
+  <p class="owned">Party On Productions is owned and operated by Julie DiOrio, Fun-Maker.</p>
+  <ul class="links">
+    <li><a href="mailto:partyonmass@gmail.com">partyonmass@gmail.com</a></li>
+    <li><a href="https://www.instagram.com/partyonproductions/" target="_blank" rel="noopener">Instagram</a></li>
+    <li><a href="http://www.facebook.com/partyonmass" target="_blank" rel="noopener">Facebook</a></li>
+  </ul>
+  <small>Julie DiOrio | Founder | Music Coordinator</small>
+</footer>
+
+<script src="js/main.js?v=5"></script>
+<script src="js/quote.js?v=3"></script>
+</body>
+</html>
