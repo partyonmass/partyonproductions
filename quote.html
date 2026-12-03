@@ -67,7 +67,7 @@
             <div class="field">
               <label for="kind">Kind of event</label>
               <select id="kind" name="eventKind">
-                <option>B'nai Mitzvot</option>
+                <option>Bar/Bat/Kabbalat Mitzvah</option>
                 <option>Wedding</option>
                 <option>Other</option>
               </select>
@@ -89,13 +89,16 @@
               <div class="checks">
                 <label><input type="checkbox" name="services" value="DJ"><span>DJ</span></label>
                 <label><input type="checkbox" name="services" value="Emcee"><span>Emcee</span></label>
-                <label><input type="checkbox" name="services" value="Photobooth"><span>Photobooth</span></label>
                 <label><input type="checkbox" name="services" value="Uplighting"><span>Uplighting</span></label>
                 <label><input type="checkbox" name="services" value="Projector/Screen Rental"><span>Projector/Screen Rental</span></label>
                 <label><input type="checkbox" name="services" value="Referral requests"><span>Referral requests</span></label>
                 <label><input type="checkbox" name="services" value="Other"><span>Other</span></label>
               </div>
             </fieldset>
+            <div class="field full">
+              <label for="heard">How did you hear about me?</label>
+              <input id="heard" name="heardAbout" type="text">
+            </div>
             <div class="field full">
               <label for="notes">Anything else?</label>
               <textarea id="notes" name="notes" rows="4"></textarea>
@@ -118,6 +121,7 @@
         </div>
       </div>
       <p class="contact-line">Prefer email? <a href="mailto:partyonmass@gmail.com">partyonmass@gmail.com</a></p>
+      <p class="contact-line" style="margin-top:18px"><a class="btn" href="https://squareup.com/appointments/book/5q2qr2x68r4ny5/LP0TB3EDXN5KB/services" target="_blank" rel="noopener">Schedule a Call</a></p>
     </div>
   </section>
 </main>
@@ -134,6 +138,6 @@
 </footer>
 
 <script src="js/main.js?v=5"></script>
-<script src="js/quote.js?v=2"></script>
+<script src="js/quote.js?v=3"></script>
 </body>
 </html>
